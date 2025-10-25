@@ -1,7 +1,22 @@
 let boxes = document.querySelectorAll('.box');
-let resetBtn = document.getElementById('#reset-btn');
-let exitBtn = document.getElementById('#exit-btn');
+let resetBtn = document.querySelector('#reset-btn');
+let exitBtn = document.querySelector('#exit-btn');
 let turn1 = true; // true for X's turn, false for O's turn
+let newBtn = document.querySelector('#new-btn');
+let message = document.querySelector('#message');
+let msgContainer = document.querySelector('.msg-container')
+let gameOver =false; // To track if the game is over
+
+
+const resetGame =() => {
+    turn1 = true;
+    gameOver = false; // Reset game over status
+    msgContainer.classList.add('hide'); 
+    boxes.forEach((box) => {
+        box.classList.remove('Player1');
+        box.classList.remove('Player2');
+    })
+}
 
 const winPattern = [
     [0, 1, 2],
@@ -14,6 +29,10 @@ const winPattern = [
     [2, 4, 6]
 ];
 
+const showWinner = (winner) => {
+    message.innerText = `Congratulations !!!! ${winner} wins the game.`;
+    msgContainer.classList.remove('hide');  
+}
 
 const checkwinner=()=> {
     for (pattern of winPattern){
@@ -23,7 +42,8 @@ const checkwinner=()=> {
 
         if (pos1 != undefined && pos2 != undefined && pos3 != undefined){
             if( pos1=== pos2 && pos2=== pos3){
-                alert(`${pos1 === 'x-img' ? "Player 1" : "Player 2"} wins!`);
+                gameOver =true; // Set game over to true
+                showWinner(pos1);
             }
     }
 }
@@ -31,16 +51,20 @@ const checkwinner=()=> {
 
 boxes.forEach((box) => {
     box.addEventListener('click', () => {
-        if (box.classList.contains('x-img') || box.classList.contains('o-img')) return;
+        if (gameOver) return; // Do nothing if the game is over
+        if (box.classList.contains('Player1') || box.classList.contains('Player2')) return;
         if (turn1) {
-            box.classList.add('x-img');
+            box.classList.add('Player1');
             console.log('player1');
             turn1 = false;
         } else {
-            box.classList.add('o-img');
+            box.classList.add('Player2');
             console.log('player2');
             turn1 = true;
         }
         checkwinner();
     });
 });
+
+resetBtn.addEventListener('click',resetGame);
+newBtn.addEventListener('click',resetGame);

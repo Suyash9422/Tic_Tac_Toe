@@ -53,14 +53,14 @@ body {
     gap:2.5vmin;
  }
 
- .x-img {
+ .Player1 {
   background-image: url('char2.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
-.o-img {
+.Player2 {
   background-image: url('char3.png');
   background-size: cover;
   background-position: center;
@@ -68,15 +68,108 @@ body {
 }
 
  #reset-btn {
-    height: 5vmin;
+    /* height: 5vmin;
     font-size: 1.25rem;
     padding: 0vmin 1vmin 0vmin 1vmin;
     text-align: center;
+    background-color: #c9cbd6;
+    border-radius: 10px; */
+
+    /*  */
+    height: 5vmin;
+    border: none;
+    padding: 0vmin 1vmin 0vmin 1vmin;
+    background-color: #B8DFE8;
+    border-radius: 5px;
+    font-size: 1rem;
+    text-align: center;
+    font-weight: 600;
+    color: #12284a;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #12284a;
+    transition: all 0.2s ease;
+
  }
+
+ #reset-btn:hover {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #12284a;
+  opacity: 0.95;
+}
 
  #exit-btn {
     height: 5vmin;
-    font-size: 1.25rem;
+    border: none;
     padding: 0vmin 1vmin 0vmin 1vmin;
-    align-items: center;
+    background-color: #AADDB1;
+    border-radius: 5px;
+    font-size: 1rem;
+    text-align: center;
+    font-weight: 600;
+    color: #12284a;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #12284a;
+    transition: all 0.2s ease;
  }
+ #exit-btn:hover {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #12284a;
+  opacity: 0.95;
+}
+
+ .msg-container {
+    height: 100vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5vmin;
+ }
+ #new-btn {
+    height: 5vmin;
+    border: none;
+    padding: 0vmin 1vmin 0vmin 1vmin;
+    background-color: #FFED9C;
+    border-radius: 5px;
+    font-size: 1rem;
+    text-align: center;
+    font-weight: 600;
+    color: #12284a;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #12284a;
+    transition: all 0.2s ease;
+ }
+
+ #new-btn:hover {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #12284a;
+  opacity: 0.95;
+}
+
+ #message {
+    font-size: 5vmin;
+    font-weight: 600;
+    margin-top: 2vmin;
+ }
+
+ .hide {
+    display:none;
+ }
+
+ .look {
+    border: none;
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #12284a;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #12284a;
+    transition: all 0.2s ease;
+ }
+
+ .look:hover {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #12284a;
+  opacity: 0.95;
+}
