@@ -14,6 +14,21 @@ const winPattern = [
     [2, 4, 6]
 ];
 
+
+const checkwinner=()=> {
+    for (pattern of winPattern){
+        let pos1 = boxes[pattern[0]].classList[1];
+        let pos2 = boxes[pattern[1]].classList[1];
+        let pos3 = boxes[pattern[2]].classList[1];
+
+        if (pos1 != undefined && pos2 != undefined && pos3 != undefined){
+            if( pos1=== pos2 && pos2=== pos3){
+                alert(`${pos1 === 'x-img' ? "Player 1" : "Player 2"} wins!`);
+            }
+    }
+}
+}
+
 boxes.forEach((box) => {
     box.addEventListener('click', () => {
         if (box.classList.contains('x-img') || box.classList.contains('o-img')) return;
@@ -26,6 +41,6 @@ boxes.forEach((box) => {
             console.log('player2');
             turn1 = true;
         }
-        
-    })
-})
+        checkwinner();
+    });
+});
