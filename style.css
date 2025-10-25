@@ -1,11 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+@font-face {
+  font-family: "Cera-Bold";
+  src: url("CeraBold.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Cera-Medium";
+  src: url("CeraMedium.woff") format("woff");
+}
 
 * {
     background-color: white;
     color:black;
     margin:0px;
     padding:0px;
-    font-family: 'Poppins', sans-serif;
+    font-family: Cera-Medium, sans-serif;
+}
+
+h1 {
+    font-family: Cera-Bold;
+    font-weight:600;
 }
 
 body {
@@ -17,7 +31,6 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 1px solid black
 }
 
 .game-box {
@@ -28,7 +41,6 @@ body {
     justify-content: center;
     align-items: center;
     gap: 1.5vmin;
-    border: 1px solid black
 }
  .box {
     height: 18vmin;
@@ -46,7 +58,6 @@ body {
  
  .op-btn {
     height: 10vh;
-    border: 1px solid black;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -82,6 +93,7 @@ body {
     background-color: #B8DFE8;
     border-radius: 5px;
     font-size: 1rem;
+    font-family: Cera-Medium;
     text-align: center;
     font-weight: 600;
     color: #12284a;
@@ -104,6 +116,7 @@ body {
     background-color: #AADDB1;
     border-radius: 5px;
     font-size: 1rem;
+    font-family: Cera-Medium;
     text-align: center;
     font-weight: 600;
     color: #12284a;
@@ -132,6 +145,7 @@ body {
     background-color: #FFED9C;
     border-radius: 5px;
     font-size: 1rem;
+    font-family: Cera-Medium;
     text-align: center;
     font-weight: 600;
     color: #12284a;
