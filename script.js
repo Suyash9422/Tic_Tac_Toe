@@ -4,7 +4,7 @@ let exitBtn = document.querySelector('#exit-btn');
 let turn1 = true; // true for X's turn, false for O's turn
 let newBtn = document.querySelector('#new-btn');
 let message = document.querySelector('#message');
-let msgContainer = document.querySelector('.msg-container')
+let msgContainer = document.querySelector('.msg-container');
 let gameOver =false; // To track if the game is over
 
 
