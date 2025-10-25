@@ -1,30 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
 * {
     background-color: white;
-    color: black;
+    color:black;
+    margin:0px;
+    padding:0px;
+    font-family: 'Poppins', sans-serif;
 }
 
+body {
+    text-align: center;
+}
 
-.main-box {
-    width: 310px;
-    height: 310px;
-    border: 1px solid black;
-
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black
 }
 
 .game-box {
-    width: 299px;
-    height: 299px;
-    display: flex;
+    height: 60vmin;
+    width: 60vmin;
+    display:flex;
     flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+    border: 1px solid black
 }
+ .box {
+    height: 18vmin;
+    width: 18vmin;
+    font-size: 8vmin;
 
-.box {
-    width: 100px;
-    height: 100px;
+    /*  */
+    background-color: #c9cbd6;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 0 #12284a;
+ }
+ 
+ .op-btn {
+    height: 10vh;
     border: 1px solid black;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 48px;
-    cursor: pointer;
+    gap:2.5vmin;
+ }
+
+ .x-img {
+  background-image: url('char2.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
+
+.o-img {
+  background-image: url('char3.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+ #reset-btn {
+    height: 5vmin;
+    font-size: 1.25rem;
+    padding: 0vmin 1vmin 0vmin 1vmin;
+    text-align: center;
+ }
+
+ #exit-btn {
+    height: 5vmin;
+    font-size: 1.25rem;
+    padding: 0vmin 1vmin 0vmin 1vmin;
+    align-items: center;
+ }
